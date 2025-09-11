@@ -36,10 +36,6 @@ def print_banner():
     shift_amount = 5
     shifted_banner = '\n'.join(' ' * shift_amount + line for line in colored_banner.splitlines())
     
-    author = "By: Str4ngerX - v1.0.0"
-    linkedin_url = "🔗 https://www.linkedin.com/in/alaloghmari/"
-    github_url = "🌐 https://github.com/LoghmariAla/"
-    
     author_shift = shift_amount + 17
     links_shift = shift_amount + 5
     
